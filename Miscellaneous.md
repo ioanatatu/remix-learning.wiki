@@ -19,6 +19,6 @@ Onboarding screens are shown only once. If you have to work on them after you al
 
 ## **Temporarily disable warnings**
 
--in the root folder in `index.js` add `console.disableYellowBox = true;`
+- in the root folder in `index.js` add `console.disableYellowBox = true;`
 
 
